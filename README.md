@@ -2,7 +2,7 @@
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:5836a6&height=200&section=header&text=Thiago%20Chirana&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20ENGINEER&descSize=14&descAlignY=55"/>
 
-  <h3>Building with Anything.</h3>
+  <h3>Building with Anything</h3>
 
   <p>Backend · Architecture · Open Source</p>
 
